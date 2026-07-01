@@ -1,0 +1,41 @@
+<div class="header">
+    <div>
+        <h2>Expense Tracker</h2>
+        <p>June 2026</p>
+    </div>
+    <div class="buttons-container">
+        <button type="button" (click)="openForm('expense')" appHighlightButton>Add Expense</button>
+        <button type="button" (click)="openForm('income')" appHighlightButton>Add Income</button>
+    </div> 
+</div>
+<div class="information-container">
+    <div class="information-card">
+        <figure class="balance-icon">
+            <img src="icons/balance.svg" alt="balance">
+        </figure>
+        <div class="information">
+            <p class="information-title">Balance</p>
+            <p class="amount-balance">{{ balance | currency:"EUR"}}</p>
+        </div>
+    </div>
+    <div class="information-card">
+        <figure class="income-icon">
+            <img src="icons/income.svg" alt="income">
+        </figure>
+        <div class="information">
+            <p class="information-title">Total Incomes</p>
+            <p class="amount-income">{{ totalIncomes | currency:"EUR"}}</p>
+        </div>
+    </div>
+    <div class="information-card">
+        <figure class="expense-icon">
+            <img src="icons/expense.svg" alt="expense">
+        </figure>
+        <div class="information">
+            <p class="information-title">Total Expenses</p>
+            <p class="amount-expense">-{{ totalExpenses | currency:"EUR"}}</p>
+        </div>
+    </div>
+</div>
+<app-transactions-form *ngIf="isFormOpen" (closeFormEvent)="closeForm()" [transactionType]="transactionType" [categories]="categories"></app-transactions-form>
+<app-transactions-list></app-transactions-list>

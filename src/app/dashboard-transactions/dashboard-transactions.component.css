@@ -1,0 +1,114 @@
+:host{
+    position: relative;
+    display: block;
+    height: 1000px;
+    background-color: black;
+}
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+h2 {
+    margin: 0;
+    font-size: 24px;
+    color: white;
+}
+p {
+    margin-top: 5px;
+    color: rgb(160, 160, 160);
+    font-size: 15px;
+    font-weight: lighter;
+}
+button {
+    padding: 5px 15px;
+    background-color: rgb(84, 204, 124);
+    border-radius: 20px;
+    border: none;
+    color: black;
+    font-size: 16px;
+    display: inline-flex;
+    align-items: center;
+}
+button::before {
+    content: "+";
+    margin-right: 10px;
+    font-size: 30px;
+}
+.buttons-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.information-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px 30px;
+    align-items: center;
+    justify-content: center;
+}
+.information-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 80px 20px 30px;
+    background-color: rgb(17, 18, 21);
+    border: 1px solid rgb(30, 32, 35);
+    border-radius: 20px;
+}
+.balance-icon {
+    margin: 0;
+    height: 20px;
+    padding: 8px;
+    background-color: rgba(3, 121, 239, 0.64);
+    border-radius: 10px;
+}
+.income-icon {
+    margin: 0;
+    height: 20px;
+    padding: 8px;
+    background-color: rgba(27, 239, 3, 0.64);
+    border-radius: 10px;
+}
+.expense-icon {
+    margin: 0;
+    height: 20px;
+    padding: 8px;
+    background-color: rgba(239, 3, 3, 0.64);
+    border-radius: 10px;
+}
+.information-card img {
+    width: 20px;
+}
+.information-title {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    color: rgb(160, 160, 160);
+}
+.amount-balance {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color: rgb(3, 121, 239);
+}
+.amount-income {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color: rgb(27, 239, 3);
+}
+.amount-expense {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color: rgb(239, 3, 3);
+}
+.information {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}

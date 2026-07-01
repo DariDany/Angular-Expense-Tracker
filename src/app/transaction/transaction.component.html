@@ -1,0 +1,18 @@
+<div class="transaction-container">
+    <div class="container-left">
+        <figure class="transactions-icon" [ngClass]="categoriesConfig[transaction.category].class">
+            <img [src]="categoriesConfig[transaction.category].icon" alt="icon">
+        </figure>
+        <div class="container-left-info">
+            <p class="transaction-title">{{ transaction.title }}</p>
+            <p class="transaction-category" [ngClass]="categoriesConfig[transaction.category].class">{{ transaction.category }}</p>
+            <p class="transaction-date">{{ transaction.date | date}}</p>
+        </div>
+    </div>
+    @if (transaction.type==='expense') {
+        <p class="expense-amount">- {{ transaction.amount | currency:'EUR'}}</p>
+    } @else {
+        <p class="income-amount">+ {{ transaction.amount | currency:'EUR'}}</p>
+    }
+    
+</div>

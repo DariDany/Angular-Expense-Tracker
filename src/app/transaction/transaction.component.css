@@ -1,0 +1,93 @@
+.transaction-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 80px 20px 30px;
+    background-color: rgb(17, 18, 21);
+    border: 1px solid rgb(30, 32, 35);
+    border-radius: 20px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px 30px;
+}
+.container-left {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.container-left-info {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    grid-template-rows: repeat(2, auto);
+    column-gap: 10px;
+    row-gap: 10px;
+    align-items: center;
+}
+p{
+    margin: 0;
+}
+.transaction-title {
+    grid-column-start: 1;
+    grid-column-end: 3;
+    font-size: 16px;
+}
+.transaction-category {
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+}
+.transaction-date{
+    color: rgb(160, 160, 160);
+    font-size: 12px;
+}
+.expense-amount {
+    color: red;
+}
+.income-amount {
+    color: green;
+}
+.transactions-icon {
+    margin: 0;
+    height: 30px;
+    padding: 10px;
+    border-radius: 15px;
+}
+.transactions-icon img{
+    width: 30px;
+}
+.food {
+    color: rgb(81, 255, 0);
+    background-color: rgba(81, 255, 0, 0.3);
+}
+.transport {
+    color: rgb(255, 200, 0);
+    background-color: rgba(255, 200, 0, 0.3);
+}
+.bills {
+    color: rgb(0, 0, 255);
+    background-color: rgba(0, 0, 255, 0.3);
+}
+.clothes {
+    color: rgb(255, 0, 255);
+    background-color: rgba(255, 0, 255, 0.3);
+}
+.other {
+    color: rgb(255, 255, 0);
+    background-color: rgba(255, 255, 0, 0.3);
+}
+.salary {
+    color: rgb(0, 0, 158);
+    background-color: rgba(0, 0, 158, 0.3);
+}
+.business {
+    color:rgb(255, 166, 0);
+    background-color: rgba(255, 166, 0, 0.3);
+}
+.freelance {
+    color:rgb(0, 255, 238);
+    background-color: rgba(0, 255, 238, 0.3);
+}
+.gifts {
+    color: rgb(255, 0, 0);
+    background-color: rgba(255, 0, 0, 0.3);
+}

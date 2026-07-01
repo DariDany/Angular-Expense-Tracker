@@ -1,0 +1,30 @@
+<form [formGroup]="transactionsForm" (ngSubmit)="onSubmit()">
+    <label>
+        Name: 
+        <input type="text" formControlName="title">
+    </label>
+    <label>
+        Category:
+        <select formControlName="category">
+            @for(category of categories; track category){
+                <option value={{category}}>{{category}}</option>
+            }
+        </select>
+    </label>
+    <label>
+        Amount:
+        <input type="number" formControlName="amount">
+    </label>
+    <label>
+        Date:
+        <input type="datetime-local" formControlName="date">
+    </label>
+    <div class="btn-container">
+        <button class="submit-btn" type="submit" appHighlightButton>Add</button>
+        <button type="button" (click)="closeForm()" appHighlightButton>Close</button>
+    </div>
+    @if(transactionsForm.invalid && transactionsForm.touched) {
+        <p class="error">All fields are required</p>
+    }
+    
+</form>
