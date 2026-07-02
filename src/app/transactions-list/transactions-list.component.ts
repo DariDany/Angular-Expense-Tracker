@@ -14,12 +14,30 @@ import { OnInit } from '@angular/core';
 })
 export class TransactionsListComponent implements OnInit{
   transactions: Transaction[] = [];
+  filteredTransactions: Transaction[] = [];
+  selectedCategory: string = 'All';
   constructor(private transactionService: TransactionService) {};
 
   ngOnInit(): void {
+    this.transactions = this.transactionService.transactions;
+    this.applyFilter();
+    
     this.transactionService.addTransaction$.subscribe(transactionState => {
       this.transactions = transactionState.transactions;
-      this.transactions = this.transactions.sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
+      this.applyFilter();
     })
+
+    this.transactionService.selectCategory$.subscribe(category => {
+      this.selectedCategory = category;
+      this.applyFilter();
+    })
+  }
+
+  applyFilter() {
+    if (this.selectedCategory === 'All') {
+      this.filteredTransactions = this.transactions;
+    } else {
+      this.filteredTransactions = this.transactions.filter(t => t.category === this.selectedCategory);
+    }
   }
 }

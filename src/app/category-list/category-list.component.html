@@ -1,0 +1,13 @@
+<ul>
+    <li (click)="selectCategory('All')"
+        [class.active]="selectedCategory === 'All'"
+        appActiveCategory>All</li>
+    <li *ngFor="let category of categoriesExpenses"
+        (click)="selectCategory(category)"
+        [class.active]="selectedCategory === category"
+        appActiveCategory>{{ category }}</li>
+    <li *ngFor="let category of categoriesIncome"
+        (click)="selectCategory(category)"
+        [class.active]="selectedCategory === category"
+        appActiveCategory>{{ category }}</li>
+</ul>

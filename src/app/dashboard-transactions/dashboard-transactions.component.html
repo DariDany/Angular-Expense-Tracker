@@ -38,4 +38,5 @@
     </div>
 </div>
 <app-transactions-form *ngIf="isFormOpen" (closeFormEvent)="closeForm()" [transactionType]="transactionType" [categories]="categories"></app-transactions-form>
+<app-category-list [categoriesExpenses]="categoriesExpenses" [categoriesIncome]="categoriesIncome"></app-category-list>
 <app-transactions-list></app-transactions-list>

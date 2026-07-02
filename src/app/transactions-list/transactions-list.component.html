@@ -1,4 +1,4 @@
-@for (transaction of transactions; track transaction.id) {
+@for (transaction of filteredTransactions; track transaction.id) {
     <app-transaction [transaction]="transaction"></app-transaction>
 }
 

@@ -4,11 +4,12 @@ import { TransactionsListComponent } from '../transactions-list/transactions-lis
 import { TransactionsFormComponent } from '../transactions-form/transactions-form.component';
 import { TransactionService } from '../services/transaction.service';
 import { HighlightButtonDirective } from '../directives/highlight-button.directive';
+import { CategoryListComponent } from '../category-list/category-list.component';
 import { CurrencyPipe } from '@angular/common';
 
 @Component({
   selector: 'app-dashboard-transactions',
-  imports: [TransactionsListComponent, TransactionsFormComponent, CommonModule, HighlightButtonDirective, CurrencyPipe],
+  imports: [TransactionsListComponent, TransactionsFormComponent, CommonModule, HighlightButtonDirective, CurrencyPipe, CategoryListComponent],
   standalone: true,
   templateUrl: './dashboard-transactions.component.html',
   styleUrl: './dashboard-transactions.component.css'
